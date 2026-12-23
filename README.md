@@ -27,8 +27,8 @@ Calculated from the confusion matrix on a balanced test set of 11,849 emails:
 ## Getting Started
 
 ```bash
-git clone https://github.com/Nandhu0107/email-spam-classifier-lstm.git
-cd email-spam-classifier-lstm
+git clone https://github.com/Nandhu0107/Email-spam-classifier-lstm.git
+cd Email-spam-classifier-lstm
 python -m venv .venv
 ```
 
