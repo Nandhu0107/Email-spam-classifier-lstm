@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+nltk
+wordcloud
+tensorflow
+scikit-learn
